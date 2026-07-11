@@ -1,0 +1,17 @@
+{
+  "name": "staj-calisma3",
+  "version": "1.0.0",
+  "description": "",
+  "main": "student-database-app.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "dotenv": "^17.4.2",
+    "pg": "^8.22.0"
+  }
+}
